@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>La Buena Mesa</title>
+</head>
+<body>
+    <header>
+        <h1>LA BUENA MESA</h1>
+        <p>Tradición, calidad y buen gusto</p>
+        
+        <nav>
+            <ul>
+                <li><a href="#Nosotros">Nosotros</a></li>
+                <li><a href="#menu">Menú</a></li>
+                <li><a href="#reservas">Reservas</a></li>
+                <li><a href="ubicacion.html">Como llegar</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section id="menu">
+            <h2>Menú</h2>
+            <p>Disfruta de una variedad de platos tradicionales y modernos, preparados con los mejores ingredientes.</p>
+
+            <article>
+                <h3>Ñoquis con salsa a elección</h3>
+                <p>ñoquis de papa con salsa bolognesa/fileto/crema</p>
+            </article>
+
+            <article>
+                <h3>Pollo al horno con guarnición</h3>
+                <p>Muslos de pollo al horno con papas y ensalada</p>
+            </article>
+
+            <article>
+                <h3>Milanesa Napolitana</h3>
+                <p>Milanesa de carne con jamón, salsa, queso y huevo</p>
+            </article>
+
+        </section>
+        <hr>
+        <aside id="Nosotros">
+            <h2>Sobre Nosotros</h2>
+            <p>En La Buena Mesa cocinamos como en casa, con recetas de siempre y el sabor de lo casero. Somos un bodegón donde se comparte entre amigos, en familia o con quien quieras disfrutar un buen plato abundante, hecho con cariño y tradición.
+                Acá la mesa siempre está servida, y la puerta abierta.</p>
+        </aside>
+        <hr>
+        <section id="reservas">
+            <h2>Reservas</h2>
+
+            <form>
+                <fieldset>
+                    <legend>Formulario de reserva</legend>
+
+                    <label for="nombre">Nombre:</label>
+                    <input type="text" id="nombre" name="nombre" required placeholder="Tu nombre">
+                    <br><br>
+
+                    <label for="telefono">Teléfono:</label>
+                    <input type="tel" id="telefono" name="telefono" required placeholder="Tu teléfono">
+                    <br><br>
+
+                    <label for="fecha">Fecha:</label>
+                    <input type="date" id="fecha" name="fecha" required placeholder="Fecha de la reserva">
+                    <br><br>
+
+                    <label for="hora">Hora:</label>
+                    <input type="time" id="hora" name="hora" required placeholder="Hora de la reserva">
+                    <br><br>
+
+                    <label for="personas">Número de personas:</label>
+                    <input type="number" id="personas" name="personas" min="1" max="20" required placeholder="ej: 2">
+                    <br><br>
+
+                    <label for="comentarios">Comentarios adicionales:</label><br>
+                    <textarea id="comentarios" name="comentarios" rows="4" cols="40" placeholder="Escribe aquí tus comentarios o solicitudes especiales"></textarea>
+                    <br><br>
+
+                    <button type="submit">Enviar Reserva</button>
+                </fieldset>
+            </form>
+    </main>
+    <footer>
+        <p>&copy; 2025 La Buena Mesa. Todos los derechos reservados.</p>
+    </footer>
+
+</body>
+</html>
